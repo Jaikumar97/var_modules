@@ -23,9 +23,9 @@ variable "instance_type" {
 }
 
 variable "ami_id" {
-  default = "ami-0f5ee92e2d63afc18"
+  default = "ami-02fffd5f990bcc920"
 }
 
 variable "key_name" {
-  default = "jaiawskey"
+  default = "jaiawsrestart"
 }
